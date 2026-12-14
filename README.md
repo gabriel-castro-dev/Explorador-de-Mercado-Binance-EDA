@@ -6,8 +6,18 @@ Sistema de Análise Exploratória de Dados (EDA) do mercado de criptomoedas com 
 
 ## Status
 
--  **Implementado**: Serviços, Controllers e lógica de requisições
--  **Em Desenvolvimento**: Exportação para XLSX e análise de dados com BI
+Projeto concluído. Esta é a versão original de análise exploratória, publicada em março de 2026. Ela evoluiu depois para a [Crypto Forecasting App](https://github.com/gabriel-castro-dev/crypto-forecasting-app), uma plataforma de engenharia de dados e Machine Learning com coleta agendada, banco PostgreSQL, API e previsões.
+
+---
+
+## Dashboards no Power BI
+
+Os DataFrames gerados pelos services foram exportados e modelados no Power BI (Power Query para o tratamento e DAX para as medidas). O painel mostra:
+
+- **Distribuição de agressores:** se os trades mais recentes são dominados por compradores ou vendedores, um sinal de pressão direcional.
+- **Dispersão de trades recentes:** como as ordens se espalham por faixa de preço e volume, revelando zonas de liquidez e possíveis suportes e resistências.
+- **Preço por hora nos últimos dias:** a movimentação do BTCUSDT hora a hora, para identificar padrões intradiários.
+- **Ranking de variação percentual:** 446 ativos monitorados ao mesmo tempo, destacando os que mais se movimentaram no período.
 
 ---
 
@@ -102,9 +112,11 @@ pip install -r requirements.txt
 ```
 
 ### 4. Configurar credenciais
-Copie o arquivo exemplo e adicione suas chaves:
+Crie a pasta `env` a partir do exemplo e adicione suas chaves:
 ```bash
-cp env/examplekeys.py env/keys.py
+mkdir env
+cp "env example/example__init__.py" env/__init__.py
+cp "env example/examplekeys.py" env/keys.py
 ```
 
 Edite `env/keys.py`:
@@ -185,6 +197,7 @@ crypto-data/
 | **Python** | 3.8+ | Linguagem base |
 | **python-binance** | Latest | SDK oficial Binance |
 | **pandas** | Latest | Estruturação e transformação de dados |
+| **Power BI** | Desktop | Dashboards (Power Query e DAX) |
 
 ---
 
