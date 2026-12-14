@@ -12,7 +12,11 @@ Projeto concluído. Esta é a versão original de análise exploratória, public
 
 ## Dashboards no Power BI
 
-Os DataFrames gerados pelos services foram exportados e modelados no Power BI (Power Query para o tratamento e DAX para as medidas). O painel mostra:
+Os DataFrames gerados pelos services foram exportados e modelados no Power BI (Power Query para o tratamento e DAX para as medidas).
+
+![Dashboard do Explorador de Mercado Binance no Power BI](docs/dashboard-powerbi.png)
+
+O painel mostra:
 
 - **Distribuição de agressores:** se os trades mais recentes são dominados por compradores ou vendedores, um sinal de pressão direcional.
 - **Dispersão de trades recentes:** como as ordens se espalham por faixa de preço e volume, revelando zonas de liquidez e possíveis suportes e resistências.
